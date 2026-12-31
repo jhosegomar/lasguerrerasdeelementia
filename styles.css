@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+body {
+  font-family: "Nunito", sans-serif;
+  background-color: rgba(16, 27, 60); /* color de respaldo mientras carga la imagen */
+  background-image: url('../lasguerrerasdeelementia/assets/fondo.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.panel {
+    background: rgba(16, 27, 60, 0.82);
+    border: 2px solid #D9B66F;
+    border-radius: 20px;
+    padding: 25px;
+    color: white;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    width: 822px;
+    box-sizing: border-box;
+}
+
+.titulo {
+    font-family: 'Cinzel', serif;
+    font-size: 80px;
+    font-weight: 800;
+    text-align: center;
+    color: #F5D98B;    
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.subtitulo {
+    color:#f8f9fa;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;   
+}
+
+.subtitulo2 {
+    color:rgb(255, 255, 255);
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    background: rgba(16, 27, 60, 0.82);   
+}
+
+#seleccionar-princesa{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjetas{
+    display: flex;
+    gap: 10px;
+}
+
+.tarjetas-de-guerreras{
+    width: 300px;
+    height: 330px;
+    background: rgba(16, 27, 60, 0.89);
+    padding: 20px;
+    box-sizing: border-box;
+    margin: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 25px;
+    color: white;   
+}
+
+.tarjetas-de-guerreras img{
+    width: 84%;
+}
+
+#boton-princesa{
+    background: rgba(16, 27, 60);
+    border: 2px solid #D9B66F;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;    
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Nunito", sans-serif;
+    margin-top: 30px;
+}
+
+input{
+    display: none;
+}
+
+input:checked + label{
+    border: 2px solid #D9B66F;    
+}
+
+#seleccionar-ataque{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.boton-de-ataque{
+    background: rgba(16, 27, 60);
+    border: 2px solid #D9B66F;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;    
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Nunito", sans-serif;
+    margin-top: 30px;
+}
+
+#mensajes{
+    width: 345px;
+    background: rgba(16, 27, 60);
+    border: 2px solid #D9B66F;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;    
+    display: flex;
+    align-items: center;    
+    flex-direction: column;
+}
+
+#boton-reiniciar{
+    background: rgb(255, 255, 255);
+    border: 2px solid #D9B66F;
+    border-radius: 20px;
+    color: rgba(16, 27, 60);
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    cursor:pointer;
+    font-family: "Nunito", sans-serif;
+}
+
+.ataques{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.tarjetas-ataques{    
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.ataques-jugador, .ataques-enemigo{
+    width: 146px;       
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+    background: rgba(16, 27, 60);
+    border: 2px solid #D9B66F;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;
+}
+
+@media (max-width: 900px) {
+    .titulo {
+        width: 100%;
+        text-align: center;
+        font-size: 30px;
+    }
+    .panel {
+        width: 90%;
+    }
+    .tarjetas, .tarjetas-ataques {
+        flex-direction: column;
+        align-items: center;
+    }
+    .tarjetas-de-guerreras{
+        width: 90%;
+        height: auto;
+    }
+}
