@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="utf-8" />
+        <title>Las Guerreras de Elementia</title>        
+        <link rel="stylesheet" href="./styles.css" />       
+    </head>
+
+    <body>      
+
+        <section id="seleccionar-princesa">
+
+            <div class="panel">
+                <h1 class="titulo">ELEMENTIA</h1>
+                <h2 class="subtitulo">Bienvenida al reino de Elementia</h2>
+                <p>Hace muchos siglos existía un reino mágico llamado Elementia, un lugar donde la naturaleza y la magia convivían en perfecta armonía gracias al poder de cuatro elementos: agua, fuego, tierra y aire. Cada elemento protegía una parte del reino y su poder era custodiado por princesas guerreras, herederas de una antigua dinastía mágica. Sin embargo, una antigua profecía anunció que solo la princesa con el dominio elemental más poderoso podría convertirse en la Guardiana Suprema de Elementia. Para descubrir quién merece ese título, las princesas deberán enfrentarse en duelos mágicos. Cada batalla pondrá a prueba sus poderes y determinará qué elemento tiene ventaja sobre el otro. ¡Ahora ha llegado el momento de elegir a tu princesa y demostrar quién es la más poderosa!.</p>
+            </div>
+
+            <h2 class="subtitulo2">Elige a tu princesa guerrera y demuestra tu poder</h2>
+            <div class="tarjetas">
+
+                <input type="radio" name="princesa" id="marina"/>
+                <label class="tarjetas-de-guerreras" for="marina">
+                   <p>Marina</p>
+                   <img src="./assets/marina.png" alt="Marina">
+                </label>
+                
+                <input type="radio" name="princesa" id="gaia"/>
+                <label class="tarjetas-de-guerreras" for="gaia">
+                    <p>Gaia</p>
+                    <img src="./assets/gaia.png" alt="Gaia">
+                </label>
+                
+                <input type="radio" name="princesa" id="aeris"/>
+                <label class="tarjetas-de-guerreras" for="aeris">
+                    <p>Aeris</p>
+                    <img src="./assets/aeris.png" alt="Aeris">
+                </label>
+                
+                <input type="radio" name="princesa" id="ignia"/>
+                <label class="tarjetas-de-guerreras" for="ignia">
+                    <p>Ignia</p>
+                    <img src="./assets/ignia.png" alt="Ignia">
+                </label>                
+            </div>     
+
+            <button id="boton-princesa">Seleccionar</button>
+
+        </section>
+
+        <section id="seleccionar-ataque">           
+
+            <h2 class="subtitulo2">Elige tu ataque:</h2>
+
+             <div class="tarjetas-ataques">
+                <button id="boton-fuego" class="boton-de-ataque">Fuego🔥</button>
+                <button id="boton-agua" class="boton-de-ataque">Agua💧</button>
+                <button id="boton-tierra" class="boton-de-ataque">Tierra🪨</button>
+                <button id="boton-aire" class="boton-de-ataque">Aire🌀</button>
+             </div>
+
+            <div id="mensajes">
+                <p id="resultado">¡Mucha suerte!</p> 
+
+                <section id="reiniciar">
+                    <button id="boton-reiniciar">Reiniciar</button>
+                </section>          
+            </div>            
+
+             <div class="ataques">
+                <div class="ataques-jugador">
+                    <p id="vidas-jugador">3</p>
+                    <p id="princesa-jugador"></p>
+                    <div id="ataques-del-jugador"></div>                    
+                </div>
+                <div class="ataques-enemigo">
+                    <p id="vidas-enemigo">3</p>
+                    <p id="princesa-enemigo"></p>
+                    <div id="ataques-del-enemigo"></div>                    
+                </div>                
+             </div> 
+        </section>
+        <script src="./js/lasguerrerasdeelementia.js"></script>             
+    </body>
+</html>
